@@ -15,4 +15,4 @@ Command | Description
 `/marry home` | Teleport to the couple's home
 `/marry home set` | Set the couple's home
 
-Note: Originally `/unity` is the normal root command and `/marry is just an alias`. So you can still do `/unity
+Note: Originally `/unity` is the normal root command and `/marry` is just an alias. So you can still do `/unity list` or `/unity gift`.
