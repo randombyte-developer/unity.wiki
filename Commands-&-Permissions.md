@@ -3,7 +3,7 @@
 The permission for players for all commands is just: `unity`
 
 Command | Permission | Description
---- | ---
+--- | --- | ---
 `/marry help` |  | A nice help page
 `/marry <player>` |  | Marry a player
 `/marry accept <player>` |  | Accept the proposal; is run when clicking the 'Accept' button
